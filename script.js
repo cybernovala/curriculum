@@ -74,7 +74,7 @@ document.getElementById("btn-generar").addEventListener("click", async () => {
   json["marca"] = obtenerMarcaUsuario();
 
   // Enviar al servidor
-  const response = await fetch("https://curriculum-9s9x.onrender.com/generar_pdf", {
+  const response = await fetch("https://curriculum-71pg.onrender.com/generar_pdf", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(json),
