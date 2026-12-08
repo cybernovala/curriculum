@@ -38,18 +38,18 @@ function agregarCampo(seccion) {
       <hr style="width:100%; margin:15px 0; border:0; border-top:2px solid #555;">
       <input type="text"
        name="fecha_experiencia"
-       placeholder="2020 - 2025"
+       placeholder="Ingrese otro rango de años"
        maxlength="11"
        style="width:130px;"
        required />
 
 <input type="text"
        name="empresa"
-       placeholder="Empresa"
+       placeholder="Otra Empresa"
        maxlength="35"
        style="width:280px;"
        required />
-      <input type="text" name="cargo" placeholder="Cargo" required />
+      <input type="text" name="cargo" placeholder="Otro Cargo" required />
     `;
   }
   contenedor.insertBefore(grupo, contenedor.lastElementChild);
