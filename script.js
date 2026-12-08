@@ -38,7 +38,7 @@ function agregarCampo(seccion) {
       <hr style="width:100%; margin:15px 0; border:0; border-top:2px solid #555;">
       <input type="text"
        name="fecha_experiencia"
-       placeholder="Ingrese otro rango de años"
+       placeholder="Otras fechas"
        maxlength="11"
        style="width:200px;"
        required />
