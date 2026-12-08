@@ -27,7 +27,7 @@ function agregarCampo(seccion) {
 
 <input type="text"
        name="establecimiento"
-       placeholder="Establecimiento"
+       placeholder="Otro establecimiento"
        maxlength="35"
        style="width:280px;"
        required />
