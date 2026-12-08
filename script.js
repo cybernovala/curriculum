@@ -40,7 +40,7 @@ function agregarCampo(seccion) {
        name="fecha_experiencia"
        placeholder="Ingrese otro rango de años"
        maxlength="11"
-       style="width:130px;"
+       style="width:200px;"
        required />
 
 <input type="text"
