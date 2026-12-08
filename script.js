@@ -35,6 +35,7 @@ function agregarCampo(seccion) {
     `;
   } else if (seccion === "laboral") {
     grupo.innerHTML = `
+      <hr style="width:100%; margin:15px 0; border:0; border-top:2px solid #555;">
       <input type="text"
        name="fecha_experiencia"
        placeholder="2020 - 2025"
