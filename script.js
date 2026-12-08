@@ -19,18 +19,18 @@ function agregarCampo(seccion) {
     grupo.innerHTML = `
       <input type="text"
        name="fecha_formacion"
-       placeholder="2020 - 2025"
+       placeholder="Ingresar años"
        maxlength="11"
        style="width:130px;"
        required />
 
 <input type="text"
        name="establecimiento"
-       placeholder="Liceo A-3"
+       placeholder="Establecimiento"
        maxlength="35"
        style="width:280px;"
        required />
-      <input type="text" name="grado" placeholder="E.Basica - Media Completa-Incompleta....." required />
+      <input type="text" name="grado" placeholder="Media Completa o estudios superiores." required />
     `;
   } else if (seccion === "laboral") {
     grupo.innerHTML = `
