@@ -17,6 +17,7 @@ function agregarCampo(seccion) {
 
   if (seccion === "academico") {
     grupo.innerHTML = `
+      <hr style="width:100%; margin:15px 0; border:0; border-top:1px solid #ccc;">
       <input type="text"
        name="fecha_formacion"
        placeholder="Ingresar años"
